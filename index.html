@@ -27,7 +27,7 @@
             >Clear All</span
           >
         </div>
-        <div class="flex flex-col">
+        <div class="flex flex-col group">
           <label
             for="mortgage-amount"
             class="text-gray-400 font-plus-jakarta-medium text-sm"
@@ -48,6 +48,11 @@
               class="w-full outline-none cursor-pointer"
             />
           </div>
+           <p
+              class="invisible group-has-[:invalid]:visible group-has-[:invalid]:text-red-500 text-sm mt-2"
+            >
+              This field is required
+            </p>
         </div>
       </section>
       <section
