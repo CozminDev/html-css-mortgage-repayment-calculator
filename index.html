@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -10,7 +10,7 @@
         font-family: "PlusJakartaBold";
         src: url("fonts/PlusJakartaSans-Bold.ttf");
       }
-       @font-face {
+      @font-face {
         font-family: "PlusJakartaMedium";
         src: url("fonts/PlusJakartaSans-Medium.ttf");
       }
@@ -18,24 +18,50 @@
   </head>
   <body class="flex items-center justify-center bg-[#e3f4fc] px-[25%]">
     <main class="bg-white grid grid-cols-2 grid-rows-1 rounded-3xl">
-        <section class="p-10">
-            <div class="flex justify-between">
-                <span class="font-plus-jakarta-bold text-[#133040] text-xl">Mortgage Calculator</span>
-                <span class="text-gray-400 font-plus-jakarta-medium text-sm">Clear All</span>
-            </div>
-            <div class="flex flex-col">
-                <label for="mortgage-amount" class="text-gray-400 font-plus-jakarta-medium text-sm">Mortgage Amount</label>
-                <div class="flex mt-2 border border-gray-600 rounded-md overflow-hidden focus-within:border-[#d7da2c] group font-plus-jakarta-bold">
-                    <p class="text-gray-600 bg-[#e3f4fc] py-2 px-3 mr-3 group-focus-within:bg-[#d7da2c]">£</p>
-                    <input type="text" id="mortgage-amount" class="w-full outline-none cursor-pointer"/>
-                </div>
-            </div>
-        </section>
-        <section class="bg-[#133040] flex flex-col items-center justify-center px-10 py-32 rounded-r-3xl rounded-bl-[15%]">
-            <img src="images/illustration-empty.svg" alt="calculator">
-            <p class="font-plus-jakarta-bold text-white text-xl mt-6">Results shown here</p>
-            <p class="text-gray-400 font-plus-jakarta-medium text-sm mt-6">Complete the form and click "calculate repayments" to see what your montly repayments would be.</p>
-        </section>
+      <section class="p-10">
+        <div class="flex justify-between">
+          <span class="font-plus-jakarta-bold text-[#133040] text-xl"
+            >Mortgage Calculator</span
+          >
+          <span class="text-gray-400 font-plus-jakarta-medium text-sm"
+            >Clear All</span
+          >
+        </div>
+        <div class="flex flex-col">
+          <label
+            for="mortgage-amount"
+            class="text-gray-400 font-plus-jakarta-medium text-sm"
+            >Mortgage Amount</label
+          >
+          <div
+            class="transition duration-100 ease-in-out flex mt-2 border border-gray-600 rounded-md overflow-hidden focus-within:border-[#d7da2c] group font-plus-jakarta-bold has-[:invalid]:border-red-500"
+          >
+            <p
+              class="text-gray-600 bg-[#e3f4fc] py-2 px-3 mr-3 group-focus-within:bg-[#d7da2c] group-has-[:invalid]:bg-red-500 group-has-[:invalid]:text-white"
+            >
+              £
+            </p>
+            <input
+              required
+              type="text"
+              id="mortgage-amount"
+              class="w-full outline-none cursor-pointer"
+            />
+          </div>
+        </div>
+      </section>
+      <section
+        class="bg-[#133040] flex flex-col items-center justify-center px-10 py-32 rounded-r-3xl rounded-bl-[15%]"
+      >
+        <img src="images/illustration-empty.svg" alt="calculator" />
+        <p class="font-plus-jakarta-bold text-white text-xl mt-6">
+          Results shown here
+        </p>
+        <p class="text-gray-400 font-plus-jakarta-medium text-sm mt-6">
+          Complete the form and click "calculate repayments" to see what your
+          montly repayments would be.
+        </p>
+      </section>
     </main>
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
@@ -44,7 +70,7 @@
           extend: {
             fontFamily: {
               "plus-jakarta-bold": ["PlusJakartaBold"],
-              "plus-jakarta-medium": ["PlusJakartaMedium"]
+              "plus-jakarta-medium": ["PlusJakartaMedium"],
             },
           },
         },
